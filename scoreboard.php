@@ -22,13 +22,12 @@
     <div class="light" style="display: none;"></div>
     <div class="container-fluid">
 
-        <div class="row">
+        <div class="row score-row">
             <!-- SCORES -->
             <div class="col-xs-4 red">
                 <div id="flipcounter-score-red" class="shadow-text">00</div>
             </div>
             <div class="col-xs-4">
-                <p class="centertitle"><img src="images/logoIF.png"></p>
                 <div class="ledboard shadow-text">
                     <div id="led-message" data-duplicated='true'></div>
                     <div id="led-watch"></div>
