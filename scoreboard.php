@@ -18,17 +18,8 @@
     <script type='text/javascript' src='js/js-scoreboard.js'></script>
     
 </head>
-<body class="barberos-l barberos-r"> <!-- barberos-l barberos-r mediasligas-l mediasligas-r ciruninjas-l ciruninjas-r renegados-l renegados-r coperos-l coperos-r -->
-	<video playsinline autoplay muted loop class="bgvid bg" style="display: none;">
-		<source src="vid/sportv2.mp4" type="video/mp4">
-	</video>
-    <video playsinline autoplay muted loop class="bgvid bgs" style="display: none;">
-        <source src="vid/exploding.mp4" type="video/mp4">
-    </video>
+<body>
     <div class="light" style="display: none;"></div>
-    <div class="light-logo" style="display: none;"></div>
-	<div class="duplas-bg duplas-bg-left"></div>
-    <div class="duplas-bg duplas-bg-right"></div>
     <div class="container-fluid">
 
         <div class="row">

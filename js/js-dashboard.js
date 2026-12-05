@@ -47,22 +47,6 @@ $( document ).ready(function() {
         });
     });
 
-    //Characters
-    $("#btn-character-update").click(function(){
-        $.post("php/score-update.php",
-        {
-            'update-mode' : 'characters-update',
-            'left_character': $('#left_character').val(),
-            'right_character': $('#right_character').val(),
-        },
-        function(data, status){
-            if(status != "success") {
-                alert("Data: " + data + "\nStatus: " + status);
-            }
-        });
-    });
-
-
     $("#btn-score-pend").click(function(){
         $.post("php/score-update.php",
         {
@@ -105,26 +89,6 @@ $( document ).ready(function() {
         } else {
             sendState('lights', false);
             $('#lights i').removeClass('glyphicon-eye-open').addClass('glyphicon-eye-close');
-        }
-    });
-
-    $("#lights-logo").click(function() {
-        if($('#lights-logo i').hasClass('glyphicon-record')) {
-            sendState('lights-logo', true);
-            $('#lights-logo i').removeClass('glyphicon-record').addClass('glyphicon-asterisk');
-        } else {
-            sendState('lights-logo', false);
-            $('#lights-logo i').removeClass('glyphicon-asterisk').addClass('glyphicon-record');
-        }
-    });
-
-    $("#bgexp").click(function() {
-        if($('#bgexp i').hasClass('glyphicon-collapse-down')) {
-            sendState('bgexp', true);
-            $('#bgexp i').removeClass('glyphicon-collapse-down').addClass('glyphicon-collapse-up');
-        } else {
-            sendState('bgexp', false);
-            $('#bgexp i').removeClass('glyphicon-collapse-up').addClass('glyphicon-collapse-down');
         }
     });
 

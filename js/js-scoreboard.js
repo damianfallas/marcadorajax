@@ -37,11 +37,6 @@ $( document ).ready(function() {
                     $("#led-message").marquee();
                 }
 
-                //Characters
-                if (data['update-mode'] == 'characters-update' || init) {
-                    $('body').attr('class','').addClass(data['left_character'] + '-l').addClass(data['right_character'] + '-r');
-                }
-
                 //UPDATE TIME
                 if (data['update-mode'] == 'led-time-update' || init) {
                     $("#led-watch").remove();
@@ -85,24 +80,6 @@ $( document ).ready(function() {
                         }
                     }
 
-                    if (data['data']=='lights-logo') {
-                        if(data['value']!='true') {
-                            turnlogoon();
-                        } else {
-                            turnlogooff();
-                        }
-                    }
-
-                    if (data['data']=='bgexp') {
-                        if(data['value']!='true') {
-                            bgexpon();
-                            console.log("01");
-                        } else {
-                            bgexpoff();
-                            console.log("02");
-                        }
-                    }
-
                     if (data['data']=='swatch-action') {
                         if(data['value']=='start') {
                             $('#led-watch').runner('start');
@@ -127,31 +104,7 @@ $( document ).ready(function() {
         $('.light').fadeOut();
     }
 
-    function turnlogoon() {
-        $('.light-logo').fadeIn();
-    }
-
-    function turnlogooff() {
-        $('.light-logo').fadeOut();
-    }
-    
-    function bgexpon() {
-        $('.bgvid.bgs').fadeIn();
-        $('.bgvid.bg').fadeOut();
-    }
-
-    function bgexpoff() {
-        $('.bgvid.bg').fadeIn();
-        $('.bgvid.bgs').fadeOut();
-    }
-    
     function pad2(number) { 
         return (number < 10 ? '0' : '') + number; 
     }
-
-    $('video').on('ended', function () {
-        console.log("llloppp");
-        this.load();
-        this.play();
-    });
 });
